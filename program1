@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+//changes committed222
 public class FibonacciSeries {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
@@ -14,13 +14,11 @@ public class FibonacciSeries {
         
         for (int i = 1; i <= n; i++) {
             System.out.print(firstTerm + " ");
-            
-            // Compute the next term
             int nextTerm = firstTerm + secondTerm;
             firstTerm = secondTerm;
             secondTerm = nextTerm;
         }
-        
+    
         scanner.close();
     }
 }
